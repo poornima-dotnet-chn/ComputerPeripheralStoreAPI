@@ -1,0 +1,6 @@
+@ComputerPeripheralStoreAPI_HostAddress = http://localhost:5282
+
+GET {{ComputerPeripheralStoreAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
